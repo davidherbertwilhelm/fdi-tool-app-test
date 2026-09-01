@@ -1,0 +1,36 @@
+
+#indicatorForm #question {
+
+  font-size: 1.25rem; /* 20px */
+  color: #272727;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.input-container {
+  
+  color: #000;
+}
+
+.option-item {
+  font-size: 1.25rem; /* 20px */
+  color: #272727;
+  line-height: 1.3;
+  font-weight: 350;
+}
+
+.multi-checkbox-options {
+  margin: 1rem 0 1.5rem;
+  padding-left: 2rem;
+  list-style-type: disc;
+}
+
+.multi-checkbox-options .option-item {
+  margin-top: 0.75rem;
+  padding-left: 0.25rem;
+}
+
+.multi-checkbox-options .option-item::marker {
+  color: #000;
+
+}
