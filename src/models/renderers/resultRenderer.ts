@@ -324,7 +324,7 @@ export class ResultRenderer {
                 </section>
 
                 <footer class="result-footer">
-                    <a href="http://localhost:8080/"
+                    <a href="../index.html"
                        class="result-action-button result-action-button--secondary">
                         ${landingPageIcon}
                         <span>Back to landing page</span>
